@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Avengers Form</title>
+<style>
+body {
+    background: black;
+    color: white;
+    font-family: Arial;
+    text-align: center;
+}
+.box {
+    background: #222;
+    width: 350px;
+    margin: 20px auto;
+    padding: 20px;
+    border: 2px solid red;
+    border-radius: 10px;
+    text-align: left;
+}
+h1 { color: red; }
+h2 { color: yellow; text-align: center; }
+input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0 15px 0;
+}
+button {
+    width: 100%;
+    padding: 12px;
+    background: red;
+    color: white;
+    border: none;
+    font-size: 16px;
+}
+iframe {
+    width: 95%;
+    max-width: 560px;
+    border: 3px solid red;
+    border-radius: 10px;
+}
+audio { width: 100%; }
+</style>
+</head>
+<body>
+
+<h1>AVENGERS ASSEMBLE</h1>
+
+<!-- VIDEO -->
+<div class="box">
+<h2>Registration Form</h2>
+
+<form>
+<label>Name</label>
+<input type="text" placeholder="Enter name">
+
+<label>Email</label>
+<input type="email" placeholder="Enter email">
+
+<label>Password</label>
+<input type="password" placeholder="Enter password">
+
+<label>Age</label>
+<input type="number" placeholder="Enter age">
+
+<label>Gender</label><br><br>
+<input type="radio" name="gender" style="width:auto;"> Male
+<input type="radio" name="gender" style="width:auto;"> Female
+<br><br>
+
+<label>Choose Hero</label>
+<select>
+<option>Iron Man</option>
+<option>Thor</option>
+<option>Hulk</option>
+<option>Captain America</option>
+<option>Spider-Man</option>
+</select>
+
+<label>Date</label>
+<input type="date">
+
+<label>Photo</label>
+<input type="file">
+
+<label>Message</label>
+<textarea rows="3" placeholder="Why join Avengers?"></textarea>
+
+<!-- AUDIO -->
+<label>Avengers Music</label><br><br>
+<audio controls>
+<source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-9.mp3" type="audio/mpeg">
+</audio>
+<br><br>
+
+<button>JOIN AVENGERS</button>
+</form>
+</div>
+
+</body>
+</html>
